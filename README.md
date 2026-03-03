@@ -3,4 +3,3 @@ our basic grocery-web app! Our app is designed to provide a seamless online shop
 🎥 [Watch the Project Demo Video](https://drive.google.com/file/d/1wvBFQwSWjgLv87I8938gdlTYeO4IQu0C/view?usp=sharing)
 demo-2:https://drive.google.com/file/d/1wvBFQwSWjgLv87I8938gdlTYeO4IQu0C/view?usp=sharing
 demo-3:https://drive.google.com/file/d/13FtZhykqOr01fl1zQ5TmeiGPgLRp8-hV/view?usp=sharing
-
